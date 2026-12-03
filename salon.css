@@ -1,5 +1,5 @@
 /* Woody Salón: añadidos sobre las hojas de Woody Físico, con un ámbar de feria como acento */
-:root{--bg:#141317;--panel:#1d1b21;--line:#36323d;--ink:#ece8ef;--muted:#a39dab;--accent:#f2b05e;--ok:#7fd39a;--d1:#5fbf86;--d2:#e2a64a;--d3:#ef6159;--d4:#b086ee}
+:root{--bg:#141317;--panel:#1d1b21;--line:#36323d;--ink:#ece8ef;--muted:#a39dab;--accent:#f2b05e;--ok:#7fd39a;--d1:#5fbf86;--d2:#e2a64a;--d3:#ef6159;--d4:#b086ee;--d5:#4f9df0}
 body{background:var(--bg)}
 .topbar.sidebar{background:#18161cf2}
 button:hover{background:#2f2a36}
@@ -19,18 +19,19 @@ dialog{background:#1c1a20;border-color:#433d4b}
 .card .cover{background:linear-gradient(140deg,#3a3242,#1f1c24)}
 .card .cover img{opacity:0;transition:opacity .25s}
 .card .cover img.ok{opacity:1}
-.card.comprado .cover{outline:2px solid var(--ok);outline-offset:2px}
+.card.comprado .cover{outline:2px solid var(--ok);outline-offset:5px}
 .card.comprado .cover::after{content:"✓";position:absolute;top:5px;right:5px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#0f1a12e6;color:var(--ok);font:700 14px system-ui}
 .card h3{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.25;min-height:2.5em}
 .card .cover .ph[hidden]{display:none}
 .card .cover .ph{position:absolute;inset:0;display:grid;place-items:center;padding:10px;text-align:center;font:15px Georgia;color:#cbb7e0}
-/* una rayita de color en el pie de la portada: lo difícil que es de encontrar */
-.card .cover .dif{position:absolute;left:0;right:0;bottom:0;height:4px}
-.dif.noaparece{background:var(--d4)}.dif.dificil{background:var(--d3)}.dif.segunda{background:var(--d2)}.dif.tienda{background:var(--d1)}.dif.sin{background:#6b6672}
+/* el borde de la portada dice cómo está la colección */
+.c-morado{--c:var(--d4)}.c-rojo{--c:var(--d3)}.c-amarillo{--c:var(--d2)}.c-azul{--c:var(--d5)}.c-verde{--c:var(--d1)}
+.card .cover{box-shadow:0 0 0 3px var(--c,#6b6672),2px 5px 12px #0008;border-radius:3px}
+.grid{padding:3px}
 .anio{grid-column:1/-1;margin:14px 0 -6px;font:600 22px Georgia;color:var(--accent);display:flex;align-items:baseline;gap:10px;border-bottom:1px solid var(--line);padding-bottom:4px}
 .anio small{font:12px system-ui;color:var(--muted)}
 .ley{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--muted);margin:-6px 0 2px}
-.ley i{display:inline-block;width:14px;height:4px;margin-right:5px;vertical-align:middle;border-radius:2px}
+.ley i{display:inline-block;width:9px;height:12px;margin-right:5px;vertical-align:-2px;border-radius:2px;border:3px solid var(--c)}
 .sentido{font-size:12px;padding:7px 10px}
 /* ficha */
 .ficha{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:start}
@@ -40,7 +41,7 @@ dialog{background:#1c1a20;border-color:#433d4b}
 .pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .pill{font-size:11.5px;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
 .pill.est{color:#111;border:0;font-weight:600}
-.pill.est.noaparece{background:var(--d4)}.pill.est.dificil{background:var(--d3)}.pill.est.segunda{background:var(--d2)}.pill.est.tienda{background:var(--d1)}.pill.est.sin{background:#8c8794}
+.pill.est{background:var(--c,#8c8794)}
 .precio{font-size:15px;margin:10px 0}
 .precio b{font-size:20px;color:var(--accent)}
 .res{font-size:13px;line-height:1.45;background:#24212a;border-radius:8px;padding:10px 12px;margin:10px 0}
