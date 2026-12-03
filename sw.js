@@ -1,5 +1,5 @@
 // Woody Salón · guarda la app en el móvil para que abra sin conexión (las portadas se guardan según las ves)
-const CACHE = 'woody-salon-78dd3cc396', PORTADAS = 'woody-salon-portadas';
+const CACHE = 'woody-salon-7f91273382', PORTADAS = 'woody-salon-portadas';
 const ARCHIVOS = ["./", "index.html", "app.js", "style.css", "fisico.css", "movil.css", "salon.css", "datos.json", "manifest.webmanifest", "icono-192.png", "icono-512.png", "icono-apple.png"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS.map(u => new Request(u, {cache: 'reload'})))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil((async () => {
