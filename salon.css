@@ -9,6 +9,12 @@ input,select,textarea,.topbar .search{background:#211e26}
 dialog{background:#1c1a20;border-color:#433d4b}
 .dot{background:var(--accent)}
 .mas{display:block;margin:26px auto 10px}
+.mas[hidden],.sentido[hidden]{display:none}
+.toolbar.filtros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.toolbar.filtros select{width:100%;min-width:0;max-width:none!important}
+.toolbar.filtros{margin-bottom:0}
+.toolbar.sub{margin-bottom:14px}
+.toolbar.sub{display:flex;align-items:center;gap:8px;margin-top:6px}
 .grid{grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:20px 14px}
 .card .cover{background:linear-gradient(140deg,#3a3242,#1f1c24)}
 .card .cover img{opacity:0;transition:opacity .25s}
@@ -54,7 +60,8 @@ dialog{background:#1c1a20;border-color:#433d4b}
  .grid{grid-template-columns:repeat(3,1fr);gap:16px 10px}
  .card h3{font-size:12px;margin-top:7px}
  .card p{font-size:10.5px}
- .toolbar select{flex:1 1 30%!important;font-size:12.5px}
+ .toolbar.filtros{grid-template-columns:1fr 1fr}
+ .toolbar select{font-size:12.5px}
  .ficha{grid-template-columns:1fr}
  .ficha .gran{width:46%;margin:0 auto}
  .ficha h2{font-size:21px}
