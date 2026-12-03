@@ -68,3 +68,9 @@ dialog{background:#1c1a20;border-color:#433d4b}
  .ficha h2{font-size:21px}
  .anio{font-size:20px}
 }
+
+.esq{display:grid;gap:0}
+.esq>div{display:grid;grid-template-columns:118px 1fr;gap:10px;align-items:baseline;font-size:13px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.esq b{font-size:11px;font-weight:600;color:var(--muted)}
+.esq .chips{display:flex;flex-wrap:wrap;gap:4px}
+.esq .chips a{font-size:12px;padding:2px 7px;border-radius:4px;background:#2a2630;color:var(--ink);text-decoration:none;white-space:nowrap}
