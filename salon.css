@@ -1,0 +1,62 @@
+/* Woody Salón: añadidos sobre las hojas de Woody Físico, con un ámbar de feria como acento */
+:root{--bg:#141317;--panel:#1d1b21;--line:#36323d;--ink:#ece8ef;--muted:#a39dab;--accent:#f2b05e;--ok:#7fd39a;--d1:#5fbf86;--d2:#e2a64a;--d3:#ef6159;--d4:#b086ee}
+body{background:var(--bg)}
+.topbar.sidebar{background:#18161cf2}
+button:hover{background:#2f2a36}
+input,select,textarea,.topbar .search{background:#211e26}
+.nav.active,.seg .on{background:#33291c;color:var(--accent);border-color:#7a5a2e}
+.info-panel{background:#1f1c24;border-color:#433d4b}
+dialog{background:#1c1a20;border-color:#433d4b}
+.dot{background:var(--accent)}
+.mas{display:block;margin:26px auto 10px}
+.grid{grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:20px 14px}
+.card .cover{background:linear-gradient(140deg,#3a3242,#1f1c24)}
+.card .cover img{opacity:0;transition:opacity .25s}
+.card .cover img.ok{opacity:1}
+.card.comprado .cover{outline:2px solid var(--ok);outline-offset:2px}
+.card.comprado .cover::after{content:"✓";position:absolute;top:5px;right:5px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#0f1a12e6;color:var(--ok);font:700 14px system-ui}
+.card h3{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.25;min-height:2.5em}
+.card .cover .ph[hidden]{display:none}
+.card .cover .ph{position:absolute;inset:0;display:grid;place-items:center;padding:10px;text-align:center;font:15px Georgia;color:#cbb7e0}
+/* una rayita de color en el pie de la portada: lo difícil que es de encontrar */
+.card .cover .dif{position:absolute;left:0;right:0;bottom:0;height:4px}
+.dif.noaparece{background:var(--d4)}.dif.dificil{background:var(--d3)}.dif.segunda{background:var(--d2)}.dif.tienda{background:var(--d1)}.dif.sin{background:#6b6672}
+.anio{grid-column:1/-1;margin:14px 0 -6px;font:600 22px Georgia;color:var(--accent);display:flex;align-items:baseline;gap:10px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.anio small{font:12px system-ui;color:var(--muted)}
+.ley{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--muted);margin:-6px 0 2px}
+.ley i{display:inline-block;width:14px;height:4px;margin-right:5px;vertical-align:middle;border-radius:2px}
+.sentido{font-size:12px;padding:7px 10px}
+/* ficha */
+.ficha{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:start}
+.ficha .gran{width:150px;aspect-ratio:2/3;object-fit:cover;border-radius:5px;box-shadow:3px 5px 13px #0007;background:#2a2630}
+.ficha h2{font:24px/1.15 Georgia;margin:0 0 4px}
+.ficha .au{color:var(--muted);font-size:13px;margin-bottom:8px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.pill{font-size:11.5px;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.pill.est{color:#111;border:0;font-weight:600}
+.pill.est.noaparece{background:var(--d4)}.pill.est.dificil{background:var(--d3)}.pill.est.segunda{background:var(--d2)}.pill.est.tienda{background:var(--d1)}.pill.est.sin{background:#8c8794}
+.precio{font-size:15px;margin:10px 0}
+.precio b{font-size:20px;color:var(--accent)}
+.res{font-size:13px;line-height:1.45;background:#24212a;border-radius:8px;padding:10px 12px;margin:10px 0}
+.ficha h4{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:16px 0 6px}
+.tomos{display:flex;flex-wrap:wrap;gap:3px}
+.tomos span{font-size:11px;min-width:24px;text-align:center;padding:2px 4px;border-radius:4px;background:#2a2630;color:var(--muted)}
+.tomos span.st{background:var(--d1);color:#10140f}
+.an{display:grid}
+.an a{display:grid;grid-template-columns:62px 1fr auto;gap:8px;align-items:baseline;text-decoration:none;color:var(--ink);font-size:13px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.an a .src{font-size:11px;font-weight:600;color:var(--muted)}
+.an a .t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.an a .p{font-weight:600}
+.acc{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.acc a,.acc button{font-size:13px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:#24212a}
+.acc button.on{background:var(--ok);color:#10140f;border-color:var(--ok)}
+@media (max-width:650px){
+ .grid{grid-template-columns:repeat(3,1fr);gap:16px 10px}
+ .card h3{font-size:12px;margin-top:7px}
+ .card p{font-size:10.5px}
+ .toolbar select{flex:1 1 30%!important;font-size:12.5px}
+ .ficha{grid-template-columns:1fr}
+ .ficha .gran{width:46%;margin:0 auto}
+ .ficha h2{font-size:21px}
+ .anio{font-size:20px}
+}

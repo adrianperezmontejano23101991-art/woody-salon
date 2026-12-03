@@ -1,0 +1,31 @@
+{
+ "name": "Woody Salón",
+ "short_name": "Salón",
+ "lang": "es",
+ "description": "Lo que te falta de manga para el Salón: portadas, precio de mercado y lo descatalogado por fecha.",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#141317",
+ "theme_color": "#141317",
+ "icons": [
+  {
+   "src": "icono-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icono-mascara.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

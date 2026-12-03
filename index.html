@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Woody Salón</title><link rel="icon" type="image/png" href="icono-192.png"><meta name="theme-color" content="#16141a"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icono-apple.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Salón"><meta name="apple-mobile-web-app-status-bar-style" content="black"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="fisico.css"><link rel="stylesheet" href="movil.css"><link rel="stylesheet" href="salon.css"></head>
+<body data-vista="salon">
+<header class="sidebar topbar"><div class="brand"><img src="icono-192.png" alt="" width="51" height="40"><span>Woody <b>Salón</b></span></div><label class="search">⌕ <input id="search" type="search" placeholder="Buscar título, autor o editorial…" aria-label="Buscar"></label>
+<nav class="views" aria-label="Secciones"><button class="nav active" data-view="salon">★ <span class="lbl">Salón</span></button><button class="nav" data-view="desc">⌛ <span class="lbl">Descatalogado</span> <span id="descCount" class="count"></span></button></nav>
+<button id="infoBtn" class="icon-btn" aria-expanded="false" aria-controls="infoPanel" title="Información">ⓘ</button></header>
+<div id="infoPanel" class="info-panel" hidden><p id="summary">Cargando…</p>
+<p><b>★ Salón</b>: tu lista de lectura en tu orden y después el resto de «Pronto» y ECC; dentro de cada parte, primero lo más difícil de encontrar.</p>
+<p><b>⌛ Descatalogado</b>: todo lo que te falta en Woody Físico (tus buscados publicados en España) que ya no se vende nuevo (o solo quedan restos de una editorial cerrada, como Glénat/EDT o la MangaLine antigua), por fecha de publicación del primer tomo, sin tener en cuenta tu prioridad.</p>
+<p>Toca una portada para ver la ficha: precio de mercado (colección completa más barata encontrada), tomos sin stock y anuncios. «Comprado» se guarda en este aparato.</p>
+<p id="fuentes" class="fine"></p>
+<p class="fine"><span class="dot"></span>Programa aparte: no toca Woody Físico.</p></div>
+<main>
+<div class="toolbar"><select id="fEst" aria-label="Disponibilidad"></select><select id="fEd" aria-label="Editorial"></select><select id="fTipo" aria-label="Tipo"></select><button id="sentido" class="sentido" title="Cambiar el sentido">↑ Más antiguo primero</button><span class="grow"></span><span id="contador" class="contador"></span></div>
+<section id="grid" class="grid"></section>
+<button id="mas" class="mas" hidden>Mostrar más</button>
+</main>
+<dialog id="detail"><button class="close" id="closeDetail" aria-label="Cerrar ficha">×</button><div id="detailContent"></div></dialog>
+<script src="app.js"></script></body></html>
